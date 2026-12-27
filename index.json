@@ -42,7 +42,14 @@
       "effectiveFromMs": 1797850800000,
       "generatedAt": "2026-12-20T15:31:23.792Z",
       "logicVersion": "msx-8"
+    },
+    {
+      "weekId": "2026-12-28",
+      "file": "weeks/2026-12-28.json",
+      "effectiveFromMs": 1798455600000,
+      "generatedAt": "2026-12-27T16:34:11.480Z",
+      "logicVersion": "msx-8"
     }
   ],
-  "updatedAt": "2026-12-20T15:31:23.792Z"
+  "updatedAt": "2026-12-27T16:34:11.480Z"
 }
